@@ -669,6 +669,10 @@ class QtConan(ConanFile):
         tc.variables["CMAKE_DISABLE_FIND_PACKAGE_Wayland"] = not with_wayland
         tc.variables["FEATURE_wayland"] = with_wayland
 
+        if self.options.get_safe("qtwebengine") and self.settings.os in ("Linux", "FreeBSD"):
+            tc.variables["FEATURE_gbm"] = "ON"
+            tc.variables["FEATURE_webengine_system_gbm"] = "ON"
+
         with_egl = self.options.get_safe("with_egl", False)
         tc.variables["CMAKE_DISABLE_FIND_PACKAGE_EGL"] = not with_egl
 
@@ -840,7 +844,12 @@ class QtConan(ConanFile):
             save(self, ".qmake.super", "")
         cmake = CMake(self)
         cmake.configure()
-        cmake.build()
+
+        with open('config.summary', 'r') as f:
+            warning(self, f)
+
+
+        ##cmake.build()
 
     @property
     def _cmake_executables_file(self):

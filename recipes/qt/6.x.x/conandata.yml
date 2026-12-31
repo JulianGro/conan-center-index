@@ -20,26 +20,8 @@ sources:
     sha256: "cedb7a6dd4aec5d1c9d03df46028a523c9a274869528a6f3041667f47d14966f"
   "6.11.3":
     url:
-      - "https://download.qt.io/official_releases/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://download.qt.io/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://mirrors.ukfast.co.uk/sites/qt.io/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://mirrors.20i.com/pub/qt.io/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://ftp.nluug.nl/languages/qt/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://mirror.netcologne.de/qtproject/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://qt-mirror.dannhauer.de/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://ftp.fau.de/qtproject/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://mirrors.dotsrc.org/qtproject/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://ftp.icm.edu.pl/packages/qt/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://ftp.acc.umu.se/mirror/qt.io/qtproject/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://www.nic.funet.fi/pub/mirrors/download.qt-project.org/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://qt.mirror.constant.com/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://mirrors.sau.edu.cn/qt/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://mirrors.cloud.tencent.com/qt/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://mirror.bjtu.edu.cn/qt/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://mirrors.sjtug.sjtu.edu.cn/qt/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://ftp.jaist.ac.jp/pub/qtproject/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-      - "https://ftp.yz.yamagata-u.ac.jp/pub/qtproject/archive/qt/6.11/6.11.3/single/qt-everywhere-src-6.11.3.tar.xz"
-    sha256: "ad0112f2aef1b94b42a7ab653cebda2f7fc9ba88ef509ec456b17be80b0bfdab"
+      - "https://data.moto9000.moe/temp/qt-everywhere-src-6.11.3.tar"
+    sha256: "3fdb6d0204c1c31145ea8c1451635aee189e9491fd12a97d49d36bf8e4faf8e7"
   "6.8.5":
     url:
       - "https://download.qt.io/archive/qt/6.8/6.8.5/single/qt-everywhere-opensource-src-6.8.5.tar.xz"
